@@ -1,10 +1,17 @@
 
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "humanity-ai-engine",
+  "name": "humanity-ai-engine-v2",
   "main": "worker.js",
   "compatibility_date": "2026-11-26",
   "ai": {
     "binding": "AI"
-  }
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "humanity-ai-engine-db",
+      "database_id": "178b7730-92f5-40f6-86dc-794b5ed01ec5"
+    }
+  ]
 }
